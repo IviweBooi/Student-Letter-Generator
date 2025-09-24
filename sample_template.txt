@@ -1,0 +1,30 @@
+To create a template for the Student Letter Generator:
+
+1. Open Microsoft Word or any word processor that can save as .docx
+2. Create a document- Use these placeholders in your template:
+  - `{name}` - Student's name
+  - `{room}` - Room number
+
+Example: "Dear {name}, your room number is {room}."
+
+Example template content:
+
+---
+[Your Institution's Letterhead]
+
+[Date]
+
+Dear {name},
+
+We are pleased to inform you that your room assignment for the upcoming semester has been confirmed. You have been assigned to Room {room} in the residence hall.
+
+Please ensure that you complete your check-in process by [check-in date]. If you have any questions or need to request a room change, please contact the housing office at [contact information].
+
+We look forward to welcoming you to campus!
+
+Sincerely,
+[Your Name]
+[Your Position]
+---
+
+Save this file with a .docx extension and upload it to the Student Letter Generator. The system will replace {{name}} and {{room}} with the actual student details you provide.

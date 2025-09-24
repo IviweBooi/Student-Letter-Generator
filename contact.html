@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Student Letter Generator</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reuse existing styles */
+        @import url('styles.css');
+        
+        /* Additional styles for contact page */
+        .content-page {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .content-page h1 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            text-align: center;
+        }
+        
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .contact-form {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-right: 1rem;
+            margin-top: 0.25rem;
+        }
+        
+        .contact-text h3 {
+            margin: 0 0 0.5rem 0;
+            color: var(--darker);
+        }
+        
+        .contact-text p {
+            margin: 0;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+        
+        .contact-text a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-text a:hover {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--darker);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .btn-send {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        
+        .btn-send:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .back-link i {
+            margin-right: 0.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #f5f7fa;
+            color: var(--primary);
+            font-size: 1.25rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <header class="app-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <h1>Student Letter Generator</h1>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-page">
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+            
+            <h1>Get in Touch</h1>
+            <p style="text-align: center; color: var(--gray); margin-bottom: 2rem;">Have questions or feedback? I'd love to hear from you!</p>
+            
+            <div class="contact-container" style="justify-content: center;">
+                <div class="contact-info" style="text-align: center;">
+                    <div class="contact-item" style="justify-content: center; margin-bottom: 2rem;">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope" style="font-size: 2.5rem; margin-bottom: 1rem; display: block;"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h2>Email Me</h2>
+                            <p style="font-size: 1.2rem;"><a href="mailto:booiiviwe4394@gmail.com">booiiviwe4394@gmail.com</a></p>
+                            <p style="margin-top: 1rem; color: var(--gray);">I'll get back to you as soon as possible</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </main>
+        
+        <footer class="app-footer">
+            <div class="container">
+                <p>© 2025 Student Letter Generator. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                    <span class="divider">•</span>
+                    <a href="terms.html" class="footer-link">Terms of Service</a>
+                    <span class="divider">•</span>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // Simple form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send this data to a server
+            console.log('Form submitted:', { name, email, subject, message });
+            
+            // Show success message
+            alert('Thank you for your message, ' + name + '! I will get back to you soon at ' + email + '.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

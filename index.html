@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Letter Generator</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <!-- Add Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Load required libraries -->
+    <script src="lib/pizzip.min.js"></script>
+    <script src="lib/pizzip-utils.min.js"></script>
+    <script src="lib/FileSaver.min.js"></script>
+    <script src="lib/docxtemplater.js"></script>
+    <script src="lib/pdfmake.min.js"></script>
+    <script src="lib/vfs_fonts.js"></script>
+</head>
+<body>
+    <div class="page-container">
+        <header class="app-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <h1>Student Letter Generator</h1>
+                    </div>
+                    <p class="tagline">Create personalized student letters in seconds</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+        
+        <!-- Template Upload Section -->
+        <div class="section">
+            <h2><i class="fas fa-file-upload"></i> 1. Upload Template</h2>
+            <div class="upload-container" id="drop-zone">
+                <div class="upload-content">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Drag & Drop your template here</h3>
+                    <p class="upload-subtitle">or</p>
+                    <label for="template-upload" class="btn primary">
+                        <i class="fas fa-folder-open"></i> Browse Files
+                        <input type="file" id="template-upload" accept=".docx" style="display: none;">
+                    </label>
+                    <p class="file-requirements">Supports: .docx (Max 5MB)</p>
+                </div>
+                <div id="template-preview" class="preview">
+                    <div class="file-preview">
+                        <i class="fas fa-file-word"></i>
+                        <div class="file-info">
+                            <span class="file-name">No template selected</span>
+                            <span class="file-size"></span>
+                        </div>
+                        <button class="btn-icon remove-file">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="template-placeholder">
+                <h3><i class="fas fa-code"></i> Template Placeholders</h3>
+                <p>Use these placeholders in your template with single curly braces:</p>
+                <ul class="placeholder-list">
+                    <li><code>{name}</code> - Student's name</li>
+                    <li><code>{room}</code> - Room number</li>
+                </ul>
+                <p class="example"><i class="fas fa-lightbulb"></i> Example: <em>"Dear {name}, your room number is {room}."</em></p>
+            </div>
+        </div>
+
+        <!-- Student Data Section -->
+        <div class="section">
+            <h2>2. Add Student Details</h2>
+            <div id="student-forms">
+                <!-- Student form will be added here dynamically -->
+            </div>
+            <button id="add-student" class="btn">+ Add Another Student</button>
+        </div>
+
+        <!-- Preview Section -->
+        <div class="section">
+            <h2>3. Preview</h2>
+            <div id="student-list" class="preview">
+                <p><i class="fas fa-users"></i> No students added yet.</p>
+            </div>
+        </div>
+
+        <!-- Download Preview Section -->
+        <div class="section" id="download-preview-section" style="display: none;">
+            <h2>4. Download Files</h2>
+            <div class="preview">
+                <p><i class="fas fa-download"></i> Ready to download <span id="file-count">0</span> files:</p>
+                <ul id="file-list" class="file-list">
+                    <li><i class="fas fa-file-word"></i> <span class="file-name">No files generated yet</span></li>
+                </ul>
+                <button id="download-all" class="btn primary">Download All Files</button>
+            </div>
+        </div>
+
+        <!-- Generate Button -->
+        <div class="section">
+            <button id="generate-letters" class="btn primary" disabled>Generate Letters</button>
+            <div id="status" class="status"></div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <div class="container">
+                <p> 2025 Student Letter Generator. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                    <span class="divider">•</span>
+                    <a href="terms.html" class="footer-link">Terms of Service</a>
+                    <span class="divider">•</span>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

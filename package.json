@@ -1,0 +1,19 @@
+{
+  "name": "student-letter-generator",
+  "version": "1.0.0",
+  "description": "A simple frontend application to generate personalized letters for students",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node download-libraries.js"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.37.0",
+    "pizzip": "^3.1.4",
+    "file-saver": "^2.0.5",
+    "pdfmake": "^0.2.7"
+  },
+  "devDependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}
